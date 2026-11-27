@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>SmartWasteCarbon</title><link rel="stylesheet" href="/static/style.css">
+    </head>
+    <body>
+<div id="auth" class="auth">
+    <section class="authbox">
+        <div class="logo">♻</div>
+        <h1>SmartWasteCarbon</h1>
+        <p>Smarter waste. Lower carbon. Greener campuses.</p>
+        <div class="tabs">
+            <button id="loginTab" class="sel">Login</button>
+            <button id="regTab">Create account</button>
+        </div>
+        <form id="authForm">
+            <div id="nameWrap" class="hide">
+                <label>Name</label>
+                <input id="name" placeholder="Your name">
+            </div>
+            <label>Email</label>
+            <input id="email" type="email" required>
+            <label>Password</label>
+            <input id="password" type="password" minlength="8" required>
+            <button class="primary" id="authSubmit">Login</button>
+            <small id="authMsg"></small>
+        </form>
+    </section>
+</div>
+<div id="app" class="layout hide">
+    <aside><div class="brand">♻ <b>SmartWasteCarbon</b>
+    </div>
+    <nav>
+        <button data-page="dashboard">▦ Dashboard</button>
+        <button data-page="waste">＋ Waste Data Entry</button>
+        <button data-page="recycling">♻ Recycling</button>
+        <button data-page="carbon">◉ Carbon Emissions</button>
+        <button data-page="predictions">⌁ Predictions & Anomalies</button>
+        <button data-page="alerts">🔔 Smart Alerts</button>
+        <button data-page="reports">▤ Analytics & Reports</button>
+        <button data-page="recommendations">✧ Recommendations</button>
+        <button data-page="users">♙ User Management</button>
+        <button data-page="settings">⚙ Settings</button>
+    </nav>
+    <button id="logout" class="logout">↪ Log out</button>
+</aside>
+<main>
+    <header>
+        <div>
+            <small>SUSTAINABILITY OVERVIEW</small>
+            <h2 id="title">Dashboard</h2>
+        </div>
+        <span id="userLabel"></span>
+    </header>
+    <section id="content"></section>
+    <footer>SmartWasteCarbon · Campus sustainability management</footer>
+</main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
